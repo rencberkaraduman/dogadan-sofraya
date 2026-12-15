@@ -3,7 +3,7 @@
 Bu proje, HTML5, CSS3 ve JavaScript kullanılarak hazırlanmış çok sayfalı bir eğitim web sitesidir.
 
 ## Sayfalar
-- `index.html`: Ana sayfa ve tanıtım
+- `index.html`: Ana sayfa, üretim aşamaları ve tanıtım alanları
 - `urunler.html`: Ürün kartları, HTML tablosu ve liste
 - `ciftligimiz.html`: Çiftlik hikâyesi ve üretim ilkeleri
 - `iletisim.html`: Form elemanları ve JavaScript doğrulaması
