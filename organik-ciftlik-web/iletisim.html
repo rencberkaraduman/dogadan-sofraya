@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Doğadan Sofraya iletişim ve bilgi talep formu."><title>İletişim | Doğadan Sofraya</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">✿</span><span>Doğadan<span class="brand-light">Sofraya</span></span></a><button class="menu-toggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button><nav class="main-nav" aria-label="Ana menü"><a href="index.html">Ana Sayfa</a><a href="urunler.html">Ürünlerimiz</a><a href="ciftligimiz.html">Çiftliğimiz</a><a class="active" href="iletisim.html">İletişim</a></nav></div></header>
+<main id="icerik">
+<section class="page-hero"><div class="container"><p class="eyebrow">BİZE ULAŞIN</p><h1>İletişim</h1><p>Sorularınızı ve önerilerinizi bize iletin.</p></div></section>
+<section class="section container contact-layout"><div><p class="eyebrow">MERHABA DEMEK İSTEDİK</p><h2>Birlikte daha <em>doğal</em></h2><p class="muted">Bu form, HTML form elemanları ve JavaScript doğrulamasını göstermek için hazırlanmıştır. Gerçek e-posta gönderimi yapmaz.</p><div class="contact-detail"><span>✉</span><div><strong>E-posta</strong><p>merhaba@dogadansofraya.example</p></div></div><div class="contact-detail"><span>⌖</span><div><strong>Adres</strong><p>Örnek Çiftlik Yolu, Türkiye</p></div></div><div class="contact-detail"><span>◷</span><div><strong>Yanıt zamanı</strong><p>Örnek çalışma saatleri: Hafta içi 09.00–17.00</p></div></div></div>
+<form class="contact-form" id="contactForm" novalidate>
+  <h2>Mesaj gönderin</h2>
+  <div class="form-row"><label for="name">Adınız Soyadınız</label><input type="text" id="name" name="name" placeholder="Adınızı yazın" required minlength="3"><small class="error" id="nameError"></small></div>
+  <div class="form-row"><label for="email">E-posta adresiniz</label><input type="email" id="email" name="email" placeholder="ornek@mail.com" required><small class="error" id="emailError"></small></div>
+  <div class="form-row"><label for="topic">Konu</label><select id="topic" name="topic" required><option value="">Konu seçin</option><option>Ürünler hakkında</option><option>Çiftlik ziyareti</option><option>Öneri ve görüş</option></select><small class="error" id="topicError"></small></div>
+  <div class="form-row"><label for="message">Mesajınız</label><textarea id="message" name="message" rows="5" placeholder="Mesajınızı buraya yazın..." required minlength="10"></textarea><small class="error" id="messageError"></small></div>
+  <label class="consent"><input type="checkbox" id="consent" required> Bilgilerimin bu örnek form kapsamında kullanılmasını kabul ediyorum.</label>
+  <small class="error" id="consentError"></small>
+  <button class="btn btn-primary submit-btn" type="submit">Gönder <span>→</span></button>
+  <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+</form></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">✿</span>Doğadan Sofraya</a><p>Toprağa saygı, sofraya lezzet.</p><small>© <span class="year"></span> Doğadan Sofraya. Eğitim projesi amaçlı örnek web sitesidir.</small></div></footer>
+</body></html>
